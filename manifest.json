@@ -1,0 +1,10 @@
+{
+  "id": "study-roadmap",
+  "name": "Study Roadmap",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Turn your notes into a staged study plan. Progress lives in note properties, due items surface in a review queue, and quiz answers are stored in frontmatter.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
